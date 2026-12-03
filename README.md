@@ -30,6 +30,7 @@
 | Проект | Описание | Стек |
 |---|---|---|
 | 🚦 [**URBAN-system_demo**](https://github.com/phant0mcyber01-hud/URBAN-system_demo) | City OS: цифровой двойник города, телеметрия в реальном времени, auto-rollbacks | `FastAPI` `WebSockets` `PostgreSQL` `Three.js` |
+| 🏫 [**ClassCheck**](https://github.com/phant0mcyber01-hud/ClassCheck) | Школьный табель: GPS-геозона + анти-спуфинг, WebAuthn (Face ID / Touch ID), RLS, импорт Excel/Word | `React 18` `TypeScript` `Supabase` `Flutter` |
 | 💊 [**Med_Course**](https://github.com/phant0mcyber01-hud/Med_Course) | E-Health Telegram-платформа контроля курсов лечения (Outbox, AES-256, 2000+ тестов) | `TypeScript` `Node.js` `PostgreSQL` |
 | 🎬 [**Nova-cinema_v2**](https://github.com/phant0mcyber01-hud/Nova-cinema_v2) | Telegram Mini App бронирования мест с Anti-Double-Booking и админкой | `React` `FastAPI` `SQLAlchemy` `Docker` |
 | 🛰 [**ORBITAL-GUARD**](https://github.com/phant0mcyber01-hud/ORBITAL-GUARD) | 3D-мониторинг околоземных объектов и орбитальных элементов (NASA Space Apps) | `CesiumJS` `3D Globe` `CelesTrak` |
