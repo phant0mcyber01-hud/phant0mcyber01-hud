@@ -29,6 +29,7 @@
 
 | Проект | Описание | Стек |
 |---|---|---|
+| 👻 [**Ghost_tool**](https://github.com/phant0mcyber01-hud/Ghost_tool) | Локальный Network Security Monitor и Zenmap-сканер в терминале с 7 правилами детекта без облака и root | `Python` `Textual` `PySide6` `SQLite WAL` |
 | 🚦 [**URBAN-system_demo**](https://github.com/phant0mcyber01-hud/URBAN-system_demo) | City OS: цифровой двойник города, телеметрия в реальном времени, auto-rollbacks | `FastAPI` `WebSockets` `PostgreSQL` `Three.js` |
 | 🏫 [**ClassCheck**](https://github.com/phant0mcyber01-hud/ClassCheck) | Школьный табель: GPS-геозона + анти-спуфинг, WebAuthn (Face ID / Touch ID), RLS, импорт Excel/Word | `React 18` `TypeScript` `Supabase` `Flutter` |
 | 💊 [**Med_Course**](https://github.com/phant0mcyber01-hud/Med_Course) | E-Health Telegram-платформа контроля курсов лечения (Outbox, AES-256, 2000+ тестов) | `TypeScript` `Node.js` `PostgreSQL` |
